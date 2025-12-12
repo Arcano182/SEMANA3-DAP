@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D'Carpi - Sitio Web</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/img/logo.png" alt="Logo D'Carpi" class="logo" />
+       <h1>D'Carpi — El sabor original de la comida</h1>
+       <p class="tagline">Innovación, Calidad y Rentabilidad en Cada Gota.</p>
+    </div>
+
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#multimedia">Multimedia</a>
+      <a href="#tabla">Tabla</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="inicio" class="container">
+    <section aria-labelledby="titulo-seccion">
+      <article class= "card">
+      <h2 id="titulo-seccion">Bienvenidos a D'Carpi</h2>
+
+      <article class="card">
+        <h3>¿Quiénes somos?</h3>
+        <p>
+          En <strong>D'Carpi</strong> nos especializamos en la creación de salsas y aliños
+          que no solo transforman las comidas, sino que además se distinguen por su rendimiento, 
+          su calidad artesanal y su innovación técnica. 
+        </p>
+
+        <h3>¿Por qué elegir D'Carpi?</h3>
+        <p>
+          Porque nos enfocamos en la calidad, de cada producto que ha sido desarrollado 
+          para ofrecer a nuestros clientes una experiencia culinaria inigualable, 
+          manteniendo un enfoque en la salud y el sabor.
+        </p>
+      </article>
+    </section>
+
+    <section class="card" id="productos" aria-labelledby="titulo-productos">
+      <h2 id="titulo-productos">Productos y usos</h2>
+
+      <article>
+        <h3>Producto destacado</h3>
+        <p>
+          <strong>Salsa de Mariscos D'Carpi</strong>: perfecta para camarones, encocados,
+          arroz marinero y parrilladas. Aporta un toque <em>gourmet</em> sin complicaciones.
+        </p>
+
+        <h3>Ideas rápidas</h3>
+        <div class="grid">
+          <div class="box">
+            <h4>Receta en 3 pasos</h4>
+            <ol>
+              <li>Saltea camarones con ajo y limón.</li>
+              <li>Agrega un chorrito de Salsa D'Carpi.</li>
+              <li>Sirve con arroz y ensalada.</li>
+            </ol>
+          </div>
+
+          <div class="box">
+            <h4>Combina con</h4>
+            <ul>
+              <li>Mariscos: camarón, calamar, concha.</li>
+              <li>Carnes: pollo a la plancha, cerdo.</li>
+              <li>Snacks: papas, patacones, yuca.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>Enlace externo</h3>
+        <p>
+          Inspírate con más recetas de mariscos aquí:
+          <a href="https://cookpad.com/ec/buscar/mariscos%20de%20ecuador" target="_blank" rel="noopener">
+            RecetasGratis (Mariscos)
+          </a>
+        </p>
+      </article>
+    </section>
+
+    <section class="card" id="multimedia" aria-labelledby="titulo-media">
+      <h2 id="titulo-media">Multimedia</h2>
+
+      <article>
+        <h3>Oportunidad de negocio</h3>
+        <figure class="media-block">
+          <img
+            src="assets/img/imagen1.jpg"
+            alt="Imagen promocional de D'Carpi - Salsa de Mariscos"
+            width="620"
+        figure>
+
+        <h3>Video promocional</h3>
+        <h4>Salsa China</h4>
+        <div class="media-block">
+          <video controls width="620">
+            <source src="assets/video/video1.mp4" type="video/mp4" />
+            Tu navegador no soporta el video.
+          </video>
+          </div>
+      </article>
+    </section>
+
+    <section class="card" id="tabla" aria-labelledby="titulo-tabla">
+      <h2 id="titulo-tabla">Tabla de información</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Uso</th>
+            <th>Recomendación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mariscos</td>
+            <td>Agregar al final para mantener aroma y frescura.</td>
+          </tr>
+          <tr>
+            <td>Parrilladas</td>
+            <td>Usar como glaseado ligero durante la cocción.</td>
+          </tr>
+          <tr>
+            <td>Snacks</td>
+            <td>Servir como dip para patacones o yuca frita.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" id="contacto" aria-labelledby="titulo-form">
+      <h2 id="titulo-form">Contacto</h2>
+
+      <article>
+        <h3>Escríbenos para pedidos o información</h3>
+        <p>
+          Completa el formulario y te responderemos lo antes posible.
+        </p>
+
+        <form action="#" method="post">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+
+          <label for="correo">Correo</label>
+          <input id="correo" name="correo" type="email" placeholder="correo@ejemplo.com" required />
+
+          <button type="submit">Enviar</button>
+        </form>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 - D'Carpi</p>
+  </footer>
+</body>
+</html>
